@@ -77,7 +77,7 @@ Works in **1 click** with default settings (`mode: "propostas_abertas"`, `modali
 ### Step 1 — Run via Apify REST API (Sync JSON Response)
 ```bash
 curl -X POST \
-  "https://api.apify.com/v2/acts/<USERNAME>~brazil-pncp-tenders-extractor/run-sync-get-dataset-items" \
+  "https://api.apify.com/v2/acts/LCortez~brazil-pncp-tenders-extractor/run-sync-get-dataset-items" \
   -H "Authorization: Bearer $APIFY_TOKEN" \
   -H "Content-Type: application/json" \
   -d '{

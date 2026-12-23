@@ -21,7 +21,7 @@
     {
       "parameters": {
         "method": "POST",
-        "url": "https://api.apify.com/v2/acts/YOUR_APIFY_USERNAME~brazil-pncp-tenders-extractor/run-sync-get-dataset-items",
+        "url": "https://api.apify.com/v2/acts/LCortez~brazil-pncp-tenders-extractor/run-sync-get-dataset-items",
         "sendHeaders": true,
         "headerParameters": {
           "parameters": [
