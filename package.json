@@ -1,0 +1,38 @@
+{
+  "name": "pncp-brazil-tenders-actor",
+  "version": "1.0.0",
+  "description": "Brazil Public Tenders (PNCP) — Official API Extractor (Apify Actor, pure HTTP)",
+  "type": "module",
+  "main": "dist/main.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node dist/main.js",
+    "start:dev": "tsx src/main.ts",
+    "build": "tsc",
+    "test": "npm run test:unit && npm run test:integration",
+    "test:unit": "node --test dist/tests/unit.test.js",
+    "test:integration": "node --test dist/tests/integration.test.js",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": [
+    "apify",
+    "actor",
+    "pncp",
+    "brazil",
+    "public-tenders",
+    "licitacoes",
+    "procurement",
+    "gov-br"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "apify": "^3.2.6"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

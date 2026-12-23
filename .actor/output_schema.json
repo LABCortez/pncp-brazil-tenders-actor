@@ -1,0 +1,13 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Brazil Public Tenders (PNCP) Output",
+  "description": "Structured dataset containing deduplicated Brazilian public tenders extracted from the official PNCP API.",
+  "properties": {
+    "tenders": {
+      "type": "string",
+      "title": "Extracted Public Tenders (JSON/CSV/Excel)",
+      "description": "All extracted and normalized PNCP tender records saved in the default Apify Dataset.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

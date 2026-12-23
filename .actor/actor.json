@@ -1,0 +1,51 @@
+{
+  "actorSpecification": 1,
+  "name": "brazil-pncp-tenders-extractor",
+  "title": "Brazil Public Tenders (PNCP) — Official API Extractor",
+  "description": "Extract structured Brazilian public tenders (licitações) directly from the official PNCP government REST API. Pure HTTP, zero browser overhead, accent-insensitive keyword filtering, and automation-ready summaries.",
+  "version": "1.0",
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 512,
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md",
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "fields": {},
+      "views": {
+        "overview": {
+          "title": "PNCP Tenders Overview",
+          "transformation": {
+            "fields": [
+              "numeroControlePNCP",
+              "uf",
+              "municipio",
+              "orgaoNome",
+              "modalidade",
+              "valorTotalEstimadoBRL",
+              "dataEncerramentoProposta",
+              "objeto",
+              "linkPortalPNCP"
+            ]
+          },
+          "display": {
+            "component": "table",
+            "properties": {
+              "numeroControlePNCP": { "label": "PNCP ID", "format": "text" },
+              "uf": { "label": "UF", "format": "text" },
+              "municipio": { "label": "Municipality", "format": "text" },
+              "orgaoNome": { "label": "Agency", "format": "text" },
+              "modalidade": { "label": "Modality", "format": "text" },
+              "valorTotalEstimadoBRL": { "label": "Est. Value (BRL)", "format": "number" },
+              "dataEncerramentoProposta": { "label": "Proposal Deadline", "format": "text" },
+              "objeto": { "label": "Object", "format": "text" },
+              "linkPortalPNCP": { "label": "PNCP Link", "format": "link" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

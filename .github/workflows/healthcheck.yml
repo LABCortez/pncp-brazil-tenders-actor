@@ -1,0 +1,44 @@
+name: PNCP API Daily Healthcheck
+
+on:
+  schedule:
+    # Daily at 10:00 UTC (07:00 America/Sao_Paulo BRT)
+    - cron: '0 10 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'src/**'
+      - 'package.json'
+      - '.github/workflows/healthcheck.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  pncp-live-healthcheck:
+    name: Build, Unit & Live PNCP API Check
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build TypeScript
+        run: npm run build
+
+      - name: Run unit tests
+        run: npm run test:unit
+
+      - name: Run live PNCP API integration test
+        run: npm run test:integration

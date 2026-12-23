@@ -1,0 +1,18 @@
+# Environment secrets (NEVER commit)
+.env
+.env.*
+!.env.example
+
+# Dependencies and build outputs
+node_modules/
+dist/
+
+# Apify local storage
+storage/
+apify_storage/
+
+# Logs and OS artifacts
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

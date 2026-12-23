@@ -1,0 +1,85 @@
+{
+  "title": "Brazil Public Tenders (PNCP) Extractor Input",
+  "description": "Configure filters to extract Brazilian public tenders directly from the official PNCP REST API. Works out-of-the-box with 1 click using default settings.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "mode": {
+      "title": "Extraction Mode",
+      "type": "string",
+      "description": "Choose between tenders currently open for proposals ('propostas_abertas') or recently published tenders ('publicacoes_recentes').",
+      "default": "propostas_abertas",
+      "prefill": "propostas_abertas",
+      "editor": "select",
+      "enum": ["propostas_abertas", "publicacoes_recentes"],
+      "enumTitles": [
+        "Open for Proposals (Propostas Abertas)",
+        "Recent Publications (Publicações Recentes)"
+      ]
+    },
+    "keywords": {
+      "title": "Keywords Filter (Optional)",
+      "type": "array",
+      "description": "Case-insensitive and accent-insensitive keywords matched against tender object, complementary info, and agency name (OR logic). Leave empty to return all matching tenders.",
+      "editor": "stringList",
+      "default": [],
+      "prefill": [],
+      "items": {
+        "type": "string"
+      }
+    },
+    "uf": {
+      "title": "Brazilian States / UF (Optional)",
+      "type": "array",
+      "description": "Filter by 2-letter Brazilian state codes (e.g., SP, RJ, MG, DF). Leave empty ([]) to include all states.",
+      "editor": "stringList",
+      "default": [],
+      "prefill": [],
+      "items": {
+        "type": "string"
+      }
+    },
+    "modalidades": {
+      "title": "PNCP Modality Codes",
+      "type": "array",
+      "description": "Official PNCP modality codes: 6 = Pregão Eletrônico, 8 = Dispensa, 4 = Concorrência Eletrônica, 5 = Concorrência Presencial, 7 = Pregão Presencial, 9 = Inexigibilidade, 12 = Credenciamento.",
+      "editor": "stringList",
+      "default": ["6", "8", "4"],
+      "prefill": ["6", "8", "4"],
+      "items": {
+        "type": "string"
+      }
+    },
+    "daysBack": {
+      "title": "Days Window",
+      "type": "integer",
+      "description": "In 'publicacoes_recentes' mode, look back this many days from today (1–30). In 'propostas_abertas' mode, controls the lookahead window (minimum 30 days) for open proposal closing dates.",
+      "default": 3,
+      "prefill": 3,
+      "minimum": 1,
+      "maximum": 30
+    },
+    "minEstimatedValue": {
+      "title": "Minimum Estimated Value (BRL)",
+      "type": "number",
+      "description": "Optional minimum total estimated contract value in Brazilian Reais (BRL).",
+      "minimum": 0
+    },
+    "maxEstimatedValue": {
+      "title": "Maximum Estimated Value (BRL)",
+      "type": "number",
+      "description": "Optional maximum total estimated contract value in Brazilian Reais (BRL).",
+      "minimum": 0
+    },
+    "maxItems": {
+      "title": "Maximum Tenders to Extract",
+      "type": "integer",
+      "description": "Maximum number of unique tenders to save to the dataset (1–2000).",
+      "default": 50,
+      "prefill": 50,
+      "minimum": 1,
+      "maximum": 2000
+    }
+  },
+  "required": []
+}
