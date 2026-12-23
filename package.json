@@ -12,9 +12,13 @@
     "start:dev": "tsx src/main.ts",
     "build": "tsc",
     "test": "npm run test:unit && npm run test:integration",
-    "test:unit": "node --test dist/tests/unit.test.js",
+    "test:unit": "node --test dist/tests/unit.test.js dist/tests/growth.test.js",
     "test:integration": "node --test dist/tests/integration.test.js",
-    "lint": "tsc --noEmit"
+    "lint": "tsc --noEmit",
+    "mine-leads": "node dist/prospecting/mineLeadsCli.js",
+    "generate-dossier": "node dist/prospecting/generateDossierCli.js",
+    "run-clients": "node dist/delivery/clientRunnerCli.js",
+    "update-site-data": "node dist/prospecting/updateSiteDataCli.js"
   },
   "keywords": [
     "apify",

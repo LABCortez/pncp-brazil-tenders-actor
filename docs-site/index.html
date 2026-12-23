@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Radar PNCP Direto — Licitações Abertas no WhatsApp às 07h30</title>
+  <meta name="description" content="Receba todo dia útil às 07h30 apenas as licitações novas do PNCP do seu nicho e estado. Teste 7 dias grátis sem cartão + Garantia 3x100k." />
+  <style>
+    :root {
+      --bg: #070d19;
+      --bg-soft: #0e172a;
+      --card: #111c33;
+      --border: #1e2f52;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --emerald: #22c55e;
+      --emerald-dark: #052e16;
+      --cyan: #38bdf8;
+      --amber: #fbbf24;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top right, #122449 0%, var(--bg) 42%);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    a { color: inherit; }
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+    header {
+      position: sticky; top: 0; z-index: 50;
+      backdrop-filter: blur(12px);
+      background: rgba(7, 13, 25, 0.82);
+      border-bottom: 1px solid rgba(30, 47, 82, 0.7);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 68px; gap: 16px; }
+    .logo { font-weight: 800; font-size: 18px; letter-spacing: -0.02em; display: flex; align-items: center; gap: 8px; }
+    .logo-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--emerald); box-shadow: 0 0 12px var(--emerald); }
+    .nav-links { display: flex; gap: 20px; align-items: center; font-size: 14px; color: var(--muted); }
+    .nav-links a { text-decoration: none; }
+    .nav-links a:hover { color: #fff; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 20px; border-radius: 10px; font-weight: 700; font-size: 14px;
+      text-decoration: none; cursor: pointer; border: none; transition: transform .15s ease, opacity .15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); opacity: .95; }
+    .btn-primary { background: var(--emerald); color: var(--emerald-dark); }
+    .btn-outline { background: transparent; color: #e2e8f0; border: 1px solid var(--border); }
+    .btn-lg { padding: 15px 26px; font-size: 16px; border-radius: 12px; }
+
+    .hero { padding: 64px 0 44px; text-align: center; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(34, 197, 94, 0.14); border: 1px solid rgba(34, 197, 94, 0.35);
+      color: #4ade80; padding: 6px 14px; border-radius: 999px; font-size: 12px; font-weight: 700;
+      text-transform: uppercase; letter-spacing: 0.04em;
+    }
+    h1 {
+      margin: 18px auto 14px; max-width: 840px;
+      font-size: clamp(30px, 5vw, 52px); line-height: 1.1; letter-spacing: -0.03em;
+    }
+    h1 span { color: #4ade80; }
+    .hero-sub { margin: 0 auto 28px; max-width: 680px; color: var(--muted); font-size: 18px; }
+    .hero-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    .trust-row {
+      margin-top: 26px; display: flex; flex-wrap: wrap; justify-content: center; gap: 18px;
+      color: var(--muted); font-size: 13px;
+    }
+    .trust-row strong { color: #e2e8f0; }
+
+    section { padding: 48px 0; }
+    .section-head { text-align: center; max-width: 720px; margin: 0 auto 30px; }
+    .section-head h2 { margin: 0 0 8px; font-size: clamp(24px, 3.6vw, 34px); letter-spacing: -0.02em; }
+    .section-head p { margin: 0; color: var(--muted); font-size: 16px; }
+
+    /* Live Preview Box */
+    .preview-shell {
+      background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 24px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+    }
+    .tabs { display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center; margin-bottom: 18px; }
+    .tab-group { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tab-btn {
+      background: #0b1324; color: var(--muted); border: 1px solid var(--border);
+      padding: 9px 14px; border-radius: 10px; cursor: pointer; font-weight: 700; font-size: 13px;
+    }
+    .tab-btn.active { background: rgba(56, 189, 248, 0.16); color: #7dd3fc; border-color: rgba(56, 189, 248, 0.5); }
+    .search-input {
+      background: #0b1324; color: #fff; border: 1px solid var(--border);
+      padding: 9px 14px; border-radius: 10px; font-size: 13px; min-width: 240px;
+    }
+    .preview-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-bottom: 16px; }
+    .mini-kpi { background: #0b1324; border: 1px solid var(--border); border-radius: 12px; padding: 14px; }
+    .mini-kpi .lbl { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+    .mini-kpi .num { font-size: 22px; font-weight: 800; margin-top: 2px; }
+    .mini-kpi .num.green { color: #4ade80; }
+    .tender-list { display: grid; gap: 12px; }
+    .tender-card {
+      background: #0b1324; border: 1px solid var(--border); border-radius: 12px; padding: 16px;
+      display: grid; grid-template-columns: 1fr auto; gap: 12px; align-items: start;
+    }
+    .tender-org { font-weight: 700; font-size: 14px; }
+    .tender-meta { font-size: 12px; color: var(--cyan); margin: 2px 0 6px; }
+    .tender-obj { font-size: 13.5px; color: #cbd5e1; margin: 0; }
+    .tender-right { text-align: right; display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+    .tender-val { font-weight: 800; color: #4ade80; font-size: 15px; white-space: nowrap; }
+    .tender-date { font-size: 12px; color: var(--amber); white-space: nowrap; }
+    .tender-link {
+      font-size: 12px; font-weight: 700; text-decoration: none; color: #7dd3fc;
+      border: 1px solid rgba(56, 189, 248, 0.35); padding: 5px 10px; border-radius: 8px;
+    }
+
+    /* Guarantee Banner */
+    .guarantee {
+      background: linear-gradient(135deg, rgba(5, 46, 22, 0.9), rgba(17, 28, 51, 0.95));
+      border: 1px solid rgba(34, 197, 94, 0.45); border-radius: 18px; padding: 28px;
+      display: grid; grid-template-columns: 1.4fr 1fr; gap: 24px; align-items: center;
+    }
+    .guarantee h3 { margin: 0 0 8px; font-size: 24px; color: #4ade80; }
+    .guarantee p { margin: 0; color: #dcfce7; font-size: 15px; }
+    .guarantee-box { background: rgba(7, 13, 25, 0.55); border: 1px solid rgba(34, 197, 94, 0.35); border-radius: 12px; padding: 16px; font-size: 13.5px; }
+    .guarantee-box li { margin-bottom: 6px; }
+
+    /* Comparison */
+    .compare-wrap { overflow-x: auto; background: var(--card); border: 1px solid var(--border); border-radius: 16px; }
+    table { width: 100%; border-collapse: collapse; min-width: 640px; }
+    th, td { padding: 14px 16px; border-bottom: 1px solid var(--border); text-align: left; font-size: 14px; }
+    th { background: #0b1324; color: var(--muted); font-size: 12px; text-transform: uppercase; }
+    .hl { color: #4ade80; font-weight: 700; }
+
+    /* Pricing */
+    .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+    .plan {
+      background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 22px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 16px;
+    }
+    .plan.featured { border-color: var(--emerald); box-shadow: 0 0 0 1px rgba(34, 197, 94, 0.35); }
+    .plan-tag { font-size: 11px; font-weight: 800; text-transform: uppercase; color: #4ade80; letter-spacing: .04em; }
+    .plan h3 { margin: 4px 0 8px; font-size: 20px; }
+    .price { font-size: 32px; font-weight: 800; line-height: 1.1; }
+    .price small { font-size: 14px; font-weight: 500; color: var(--muted); }
+    .alt-price { font-size: 13px; color: var(--cyan); margin-top: 4px; }
+    .plan ul { padding-left: 18px; margin: 14px 0 0; color: #cbd5e1; font-size: 13.5px; }
+    .plan li { margin-bottom: 7px; }
+
+    /* Trial Form */
+    .form-card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 28px;
+      max-width: 760px; margin: 0 auto;
+    }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .field { display: flex; flex-direction: column; gap: 6px; }
+    .field.full { grid-column: 1 / -1; }
+    label { font-size: 13px; font-weight: 600; color: #cbd5e1; }
+    input, select {
+      background: #0b1324; border: 1px solid var(--border); border-radius: 10px;
+      padding: 12px 14px; color: #fff; font-size: 14px;
+    }
+
+    /* FAQ */
+    .faq-grid { display: grid; gap: 12px; max-width: 820px; margin: 0 auto; }
+    details { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; }
+    summary { font-weight: 700; cursor: pointer; font-size: 15px; }
+    details p { margin: 10px 0 0; color: var(--muted); font-size: 14px; }
+
+    footer { border-top: 1px solid var(--border); padding: 28px 0 42px; text-align: center; color: var(--muted); font-size: 13px; }
+    @media (max-width: 760px) {
+      .nav-links { display: none; }
+      .tender-card { grid-template-columns: 1fr; }
+      .tender-right { align-items: flex-start; text-align: left; }
+      .guarantee { grid-template-columns: 1fr; }
+      .form-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="logo"><span class="logo-dot"></span><span id="brand-name">Radar PNCP Direto</span></div>
+      <nav class="nav-links">
+        <a href="#ao-vivo">Editais Ao Vivo</a>
+        <a href="#garantia">Garantia 3×100k</a>
+        <a href="#planos">Planos</a>
+        <a href="#faq">Dúvidas</a>
+      </nav>
+      <a class="btn btn-primary" href="#teste-gratis">Testar 7 Dias Grátis</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <span class="pill">Fonte Oficial PNCP · Lei 14.133/2021 · Sem Cartão</span>
+      <h1>Receba as <span>licitações abertas</span> do seu nicho no WhatsApp todo dia às 07h30</h1>
+      <p class="hero-sub">Chega de perder horas garimpando portais ou pagar R$ 400 a R$ 1.500/mês em sistemas complexos. Conectamos direto na API oficial do governo e entregamos só editais novos, filtrados por ramo, estado e valor.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary btn-lg" href="#teste-gratis">Quero Meu Dossiê + 7 Dias Grátis</a>
+        <a class="btn btn-outline btn-lg" href="#ao-vivo">Ver Editais Abertos Agora ↓</a>
+      </div>
+      <div class="trust-row">
+        <span>✓ <strong>100% API Oficial PNCP</strong> (Gov.br)</span>
+        <span>✓ <strong>Sem cartão de crédito</strong> no teste</span>
+        <span>✓ <strong>Garantia 3×100k</strong> por semana</span>
+        <span>✓ <strong>Sem fidelidade</strong> (cancela em 1 msg)</span>
+      </div>
+    </section>
+
+    <section id="ao-vivo" class="container">
+      <div class="section-head">
+        <h2>Prova Viva: Editais Reais Abertos no PNCP</h2>
+        <p>Veja uma amostra real extraída diretamente da API pública do governo. Escolha o segmento abaixo e filtre por palavra-chave:</p>
+      </div>
+      <div class="preview-shell">
+        <div class="tabs">
+          <div class="tab-group" id="niche-tabs"></div>
+          <input id="filter-input" class="search-input" type="search" placeholder="Filtrar por cidade, UF ou palavra..." />
+        </div>
+        <div class="preview-kpis">
+          <div class="mini-kpi"><div class="lbl">Amostra Aberta no Nicho</div><div class="num" id="kpi-count">—</div></div>
+          <div class="mini-kpi"><div class="lbl">Volume Estimado na Amostra</div><div class="num green" id="kpi-value">—</div></div>
+          <div class="mini-kpi"><div class="lbl">Última Atualização PNCP</div><div class="num" style="font-size:15px;padding-top:6px;" id="kpi-updated">—</div></div>
+        </div>
+        <div class="tender-list" id="tender-list">
+          <p style="color:#94a3b8;">Carregando editais reais do PNCP...</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="garantia" class="container">
+      <div class="guarantee">
+        <div>
+          <h3>Garantia Blindada 3×100k (Risco Zero)</h3>
+          <p>Você não paga para "testar se funciona". Primeiro você recebe <strong>7 dias gratuitos</strong> com editais reais do seu ramo. Depois de assinar, se em qualquer semana o radar não entregar pelo menos <strong>3 editais aderentes somando R$ 100.000+</strong>, aquela semana sai <strong>100% de graça</strong>.</p>
+        </div>
+        <ul class="guarantee-box">
+          <li><strong>Sem cartão no teste:</strong> zero surpresa na fatura.</li>
+          <li><strong>Sem fidelidade:</strong> pause ou cancele respondendo no WhatsApp.</li>
+          <li><strong>Zero ruído:</strong> deduplicação automática para nunca repetir o mesmo edital.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="section-head">
+        <h2>Por Que Empresas Trocam Sistemas Caros pelo Radar PNCP Direto</h2>
+      </div>
+      <div class="compare-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Critério</th>
+              <th>Busca Manual no PNCP</th>
+              <th>Sistemas Tradicionais (Effecti / Siga Pregão)</th>
+              <th class="hl">Radar PNCP Direto</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Tempo gasto por dia</td>
+              <td>1h a 2h/dia garimpando</td>
+              <td>20–40 min configurando painel</td>
+              <td class="hl">2 min lendo no WhatsApp às 07h30</td>
+            </tr>
+            <tr>
+              <td>Investimento</td>
+              <td>Custo alto de hora da equipe</td>
+              <td>R$ 397 a R$ 1.500+/mês</td>
+              <td class="hl">R$ 79/semana ou R$ 247/mês</td>
+            </tr>
+            <tr>
+              <td>Prova antes de pagar</td>
+              <td>—</td>
+              <td>Demo comercial demorada</td>
+              <td class="hl">Dossiê grátis na hora + 7 dias grátis</td>
+            </tr>
+            <tr>
+              <td>Garantia de retorno</td>
+              <td>Nenhuma</td>
+              <td>Nenhuma</td>
+              <td class="hl">Garantia 3×100k por semana</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="planos" class="container">
+      <div class="section-head">
+        <h2>Planos Transparentes (Pix Automático ou Cartão)</h2>
+        <p>Comece grátis por 7 dias. Só pague quando comprovar que os editais chegam no seu perfil.</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="plan">
+          <div>
+            <span class="plan-tag">Comece Sem Risco</span>
+            <h3>Teste 7 Dias</h3>
+            <div class="price">R$ 0 <small>/ 7 dias</small></div>
+            <ul>
+              <li>Dossiê inicial com editais abertos hoje</li>
+              <li>Alertas diários às 07h30 (dias úteis)</li>
+              <li>WhatsApp, Telegram ou E-mail</li>
+              <li>Sem cadastrar cartão de crédito</li>
+            </ul>
+          </div>
+          <a class="btn btn-outline" href="#teste-gratis">Ativar 7 Dias Grátis</a>
+        </div>
+
+        <div class="plan featured">
+          <div>
+            <span class="plan-tag">Mais Escolhido · PMEs</span>
+            <h3>Radar Entrada</h3>
+            <div class="price">R$ <span id="p-weekly">79</span> <small>/semana</small></div>
+            <div class="alt-price">ou R$ <span id="p-monthly">247</span>/mês (economize 22%)</div>
+            <ul>
+              <li>1 nicho + até 5 estados (UF)</li>
+              <li>Filtro sem acento por objeto e órgão</li>
+              <li>Resumo de 2 linhas + link oficial PNCP</li>
+              <li><strong>Garantia 3×100k inclusa</strong></li>
+            </ul>
+          </div>
+          <a class="btn btn-primary" id="cta-weekly" href="#teste-gratis">Assinar após 7 Dias Grátis</a>
+        </div>
+
+        <div class="plan">
+          <div>
+            <span class="plan-tag">Escala Nacional</span>
+            <h3>Radar Pro + Vencimentos</h3>
+            <div class="price">R$ <span id="p-pro">497</span> <small>/mês</small></div>
+            <div class="alt-price">ou R$ 147/semana sem fidelidade</div>
+            <ul>
+              <li>Brasil inteiro (27 UFs) e múltiplos nichos</li>
+              <li>Planilha Excel/CSV consolidada semanal</li>
+              <li><strong>Radar de Contratos Vencendo em 60 dias</strong></li>
+              <li>Ajustes ilimitados de palavras-chave</li>
+            </ul>
+          </div>
+          <a class="btn btn-outline" id="cta-pro" href="#teste-gratis">Quero o Radar Pro</a>
+        </div>
+
+        <div class="plan">
+          <div>
+            <span class="plan-tag">Para Consultores</span>
+            <h3>White-Label Assessorias</h3>
+            <div class="price">R$ <span id="p-wl">997</span> <small>/mês</small></div>
+            <div class="alt-price">até 15 CNPJs · Ilimitado R$ 1.497/mês</div>
+            <ul>
+              <li>Entrega separada por cliente da assessoria</li>
+              <li>Integração pronta n8n / Telegram / API</li>
+              <li>Piloto grátis de 7 dias para 3 clientes</li>
+              <li>Suporte prioritário na configuração</li>
+            </ul>
+          </div>
+          <a class="btn btn-outline" id="cta-wl" href="#teste-gratis">Solicitar Piloto Assessoria</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="teste-gratis" class="container">
+      <div class="form-card">
+        <div class="section-head" style="margin-bottom:20px;">
+          <h2>Receba Seu Dossiê Gratuito + 7 Dias de Alerta</h2>
+          <p>Preencha em 30 segundos e receba no WhatsApp os editais abertos hoje no seu ramo.</p>
+        </div>
+        <form id="trial-form" class="form-grid">
+          <div class="field">
+            <label for="f-company">Nome da Empresa</label>
+            <input id="f-company" required placeholder="Ex: TechSul Soluções Ltda" />
+          </div>
+          <div class="field">
+            <label for="f-name">Seu Nome</label>
+            <input id="f-name" required placeholder="Ex: Carlos Mendes" />
+          </div>
+          <div class="field">
+            <label for="f-niche">O Que Sua Empresa Vende (Palavras-chave)</label>
+            <input id="f-niche" required placeholder="Ex: notebooks, software, manutenção predial" />
+          </div>
+          <div class="field">
+            <label for="f-uf">Estados Onde Atende (UF)</label>
+            <input id="f-uf" required placeholder="Ex: SP, MG, RJ ou Brasil inteiro" />
+          </div>
+          <div class="field full">
+            <label for="f-plan">Perfil de Interesse</label>
+            <select id="f-plan">
+              <option value="Teste 7 Dias Grátis (PME)">Sou empresa fornecedora — quero Teste 7 Dias Grátis</option>
+              <option value="Radar Pro + Vencimentos">Quero Radar Pro + Contratos Vencendo</option>
+              <option value="Piloto White-Label Assessoria">Sou Assessoria / Consultor de Licitações (Piloto 3 CNPJs)</option>
+            </select>
+          </div>
+          <div class="field full">
+            <button type="submit" class="btn btn-primary btn-lg">Gerar Meu Dossiê Grátis no WhatsApp →</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section id="faq" class="container">
+      <div class="section-head"><h2>Perguntas Frequentes</h2></div>
+      <div class="faq-grid">
+        <details open>
+          <summary>De onde vêm as licitações monitoradas?</summary>
+          <p>Diretamente da API pública oficial do PNCP (Portal Nacional de Contratações Públicas — pncp.gov.br), obrigatório pela Nova Lei de Licitações (Lei 14.133/2021) para órgãos federais, estaduais e municipais.</p>
+        </details>
+        <details>
+          <summary>Preciso cadastrar cartão de crédito para testar 7 dias?</summary>
+          <p>Não. Você testa por 7 dias completos recebendo editais reais do seu nicho sem informar cartão. Só ativa a recorrência via Pix Automático ou cartão se aprovar a qualidade das oportunidades.</p>
+        </details>
+        <details>
+          <summary>Serve para Microempresas (ME) e Empresas de Pequeno Porte (EPP)?</summary>
+          <p>Sim! Filtramos inclusive Dispensas Eletrônicas (modalidade 8) e Pregões Eletrônicos (modalidade 6) de menor e médio porte, ideais para ME e EPP começarem ou escalarem vendas ao governo.</p>
+        </details>
+        <details>
+          <summary>Posso cancelar quando quiser?</summary>
+          <p>Sim. Não existe contrato de fidelidade nem multa. Basta mandar uma mensagem no WhatsApp pedindo pausa ou cancelamento.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p><strong id="footer-brand">Radar PNCP Direto</strong> · Dados públicos oficiais do PNCP (Lei 14.133/2021) · Também disponível como <a id="apify-link" href="https://apify.com/lcortez/brazil-pncp-tenders-extractor" target="_blank" rel="noopener noreferrer" style="color:#7dd3fc;">API REST / Apify Actor</a> para desenvolvedores.</p>
+    </div>
+  </footer>
+
+  <script>
+    const fmtBRL = (v) =>
+      typeof v === 'number' && v > 0
+        ? new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 }).format(v)
+        : 'Sigiloso / N/D';
+
+    const fmtDate = (iso) => {
+      if (!iso) return 'N/D';
+      const m = String(iso).match(/^(\d{4})-(\d{2})-(\d{2})(?:T(\d{2}:\d{2}))?/);
+      return m ? `${m[3]}/${m[2]}/${m[1]}${m[4] ? ' ' + m[4] : ''}` : iso;
+    };
+
+    let siteConfig = {
+      brandName: 'Radar PNCP Direto',
+      whatsappNumber: '5511999999999',
+      weeklyPriceBRL: 79,
+      monthlyPriceBRL: 247,
+      proMonthlyPriceBRL: 497,
+      whitelabelMonthlyPriceBRL: 997,
+      paymentLinks: {}
+    };
+    let previewData = null;
+    let activeNicheId = null;
+
+    function renderTenders() {
+      const listEl = document.getElementById('tender-list');
+      if (!previewData || !previewData.niches.length) {
+        listEl.innerHTML = '<p style="color:#94a3b8;">Amostra temporariamente indisponível.</p>';
+        return;
+      }
+      const niche = previewData.niches.find((n) => n.id === activeNicheId) || previewData.niches[0];
+      const q = (document.getElementById('filter-input').value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+      const filtered = niche.samples.filter((t) => {
+        if (!q) return true;
+        const hay = `${t.objeto} ${t.orgaoNome} ${t.municipio || ''} ${t.uf || ''}`.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+        return hay.includes(q);
+      });
+
+      const sumVal = filtered.reduce((acc, t) => acc + (t.valorTotalEstimadoBRL || 0), 0);
+      document.getElementById('kpi-count').textContent = `${filtered.length} editais abertos`;
+      document.getElementById('kpi-value').textContent = fmtBRL(sumVal);
+      document.getElementById('kpi-updated').textContent = fmtDate(previewData.updatedAt);
+
+      if (!filtered.length) {
+        listEl.innerHTML = '<p style="color:#94a3b8;">Nenhum edital na amostra para esse filtro. Solicite o dossiê completo gratuito abaixo.</p>';
+        return;
+      }
+
+      listEl.innerHTML = filtered.map((t) => `
+        <div class="tender-card">
+          <div>
+            <div class="tender-org">${t.orgaoNome}</div>
+            <div class="tender-meta">${[t.municipio, t.uf].filter(Boolean).join('/') || 'Brasil'} · ${t.modalidade || 'Licitação'} · ${t.numeroControlePNCP}</div>
+            <p class="tender-obj">${t.objeto.slice(0, 210)}${t.objeto.length > 210 ? '…' : ''}</p>
+          </div>
+          <div class="tender-right">
+            <div class="tender-val">${fmtBRL(t.valorTotalEstimadoBRL)}</div>
+            <div class="tender-date">Encerra: ${fmtDate(t.dataEncerramentoProposta)}</div>
+            ${t.linkPortalPNCP ? `<a class="tender-link" href="${t.linkPortalPNCP}" target="_blank" rel="noopener noreferrer">Abrir no PNCP ↗</a>` : ''}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    async function init() {
+      try {
+        const cfgRes = await fetch('./site-config.json');
+        if (cfgRes.ok) siteConfig = { ...siteConfig, ...(await cfgRes.json()) };
+      } catch {}
+
+      document.getElementById('brand-name').textContent = siteConfig.brandName;
+      document.getElementById('footer-brand').textContent = siteConfig.brandName;
+      document.getElementById('p-weekly').textContent = siteConfig.weeklyPriceBRL;
+      document.getElementById('p-monthly').textContent = siteConfig.monthlyPriceBRL;
+      document.getElementById('p-pro').textContent = siteConfig.proMonthlyPriceBRL;
+      document.getElementById('p-wl').textContent = siteConfig.whitelabelMonthlyPriceBRL;
+      if (siteConfig.apifyStoreUrl) document.getElementById('apify-link').href = siteConfig.apifyStoreUrl;
+      if (siteConfig.paymentLinks?.weekly) document.getElementById('cta-weekly').href = siteConfig.paymentLinks.weekly;
+      if (siteConfig.paymentLinks?.pro) document.getElementById('cta-pro').href = siteConfig.paymentLinks.pro;
+      if (siteConfig.paymentLinks?.whitelabel) document.getElementById('cta-wl').href = siteConfig.paymentLinks.whitelabel;
+
+      try {
+        const dataRes = await fetch('./data/live-preview.json');
+        if (dataRes.ok) {
+          previewData = await dataRes.json();
+          activeNicheId = previewData.niches[0]?.id;
+          const tabsEl = document.getElementById('niche-tabs');
+          tabsEl.innerHTML = previewData.niches.map((n, i) =>
+            `<button type="button" class="tab-btn ${i === 0 ? 'active' : ''}" data-id="${n.id}">${n.label}</button>`
+          ).join('');
+          tabsEl.addEventListener('click', (e) => {
+            const btn = e.target.closest('.tab-btn');
+            if (!btn) return;
+            activeNicheId = btn.dataset.id;
+            tabsEl.querySelectorAll('.tab-btn').forEach((b) => b.classList.toggle('active', b === btn));
+            renderTenders();
+          });
+          renderTenders();
+        }
+      } catch {}
+
+      document.getElementById('filter-input').addEventListener('input', renderTenders);
+      document.getElementById('trial-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const company = document.getElementById('f-company').value.trim();
+        const name = document.getElementById('f-name').value.trim();
+        const niche = document.getElementById('f-niche').value.trim();
+        const uf = document.getElementById('f-uf').value.trim();
+        const plan = document.getElementById('f-plan').value;
+        const msg = `Olá! Sou ${name}, da ${company}.\nQuero ativar: ${plan}\nRamo / Palavras-chave: ${niche}\nEstados (UF): ${uf}\nPode gerar meu dossiê gratuito com editais abertos hoje no PNCP?`;
+        const waDigits = String(siteConfig.whatsappNumber || '5511999999999').replace(/\D/g, '');
+        window.open(`https://wa.me/${waDigits}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
+      });
+    }
+
+    init();
+  </script>
+</body>
+</html>

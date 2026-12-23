@@ -1,0 +1,253 @@
+{
+  "updatedAt": "2026-12-23T23:01:47.867Z",
+  "source": "API Oficial PNCP (pncp.gov.br)",
+  "niches": [
+    {
+      "id": "ti",
+      "label": "TI, Software e Informática",
+      "keywords": [
+        "informatica",
+        "software",
+        "computador",
+        "notebook",
+        "servidor",
+        "sistema",
+        "nuvem"
+      ],
+      "totalTenders": 8,
+      "totalEstimatedValueBRL": 46743488.11,
+      "samples": [
+        {
+          "numeroControlePNCP": "51885242000140-1-000240/2026",
+          "orgaoNome": "MUNICIPIO DE CAMPINAS",
+          "uf": "SP",
+          "municipio": "Campinas",
+          "modalidade": "Pregão - Eletrônico",
+          "objeto": "Prestação de serviços de transporte, compreendendo a disponibilização de veículos e motoristas, sem fornecimento de combustível, destinados ao transporte de pessoas, materiais, documentos e pequenas cargas.",
+          "valorTotalEstimadoBRL": 32813775.9,
+          "dataEncerramentoProposta": "2027-01-05T10:00:00",
+          "linkPortalPNCP": "https://pncp.gov.br/app/editais/51885242000140/2026/240"
+        },
+        {
+          "numeroControlePNCP": "07954605000160-1-000752/2026",
+          "orgaoNome": "MUNICIPIO DE FORTALEZA",
+          "uf": "CE",
+          "municipio": "Fortaleza",
+          "modalidade": "Pregão - Eletrônico",
+          "objeto": "EXECUÇÃO DE SERVIÇOS DE PODA DE ÁRVORES, COM VISTAS À DESOBSTRUÇÃO DO SISTEMA DE ILUMINAÇÃO PÚBLICA E DA REDE SEMAFÓRICA",
+          "valorTotalEstimadoBRL": 8192576.56,
+          "dataEncerramentoProposta": "2027-01-05T09:00:00",
+          "linkPortalPNCP": "https://pncp.gov.br/app/editais/07954605000160/2026/752"
+        },
+        {
+          "numeroControlePNCP": "87849923000109-1-000383/2026",
+          "orgaoNome": "MUNICIPIO DE BENTO GONCALVES",
+          "uf": "RS",
+          "municipio": "Bento Gonçalves",
+          "modalidade": "Pregão - Eletrônico",
+          "objeto": "ABERTURA DE PROCESSO LICITATÓRIO PARA A CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇO DE GERAÇÃO DISTRIBUÍDA DE ENERGIA ELÉTRICA, POR MEIO DO SISTEMA DE COMPENSAÇÃO DE ENERGIA ELÉTRICA (SCEE), NA MODALIDADE DE GERAÇÃO COMPARTILHADA, MEDIANTE UTILIZAÇÃO DE FONTE RENOVÁVEL, DESTINADA A COMPENSAÇÃO DOS CRÉDITOS DE ENERGIA ELÉTRICA NAS UNIDADES CONSUMIDORAS, POR MEIO DE PREGÃO ELETRÔNICO, VISANDO O MAIOR DESCONTO PERCENTUAL INCIDENTE SOBRE O VALOR DA ENERGIA ELÉTRICA COMPENSADA NAS FATURAS MENSAIS DAS UNIDADES CONSUMIDORAS DO MUNÍCIPIO DE BENTO GONÇALVES.",
+          "valorTotalEstimadoBRL": 2195502.73,
+          "dataEncerramentoProposta": "2027-02-08T08:30:00",
+          "linkPortalPNCP": "https://pncp.gov.br/app/editais/87849923000109/2026/383"
+        },
+        {
+          "numeroControlePNCP": "13127340000120-1-000036/2025",
+          "orgaoNome": "SECRETARIA DE ESTADO DE ADMINISTRACAO PENITENCIARIA - SEAP",
+          "uf": "MA",
+          "municipio": "São Luís",
+          "modalidade": "Pregão - Eletrônico",
+          "objeto": "Contratação de empresa para prestação de serviços de locação de ônibus convencional, com motorista e combustível inclusos, destinado ao transporte dos servidores lotados na Unidade de Brejo/MA",
+          "valorTotalEstimadoBRL": 1369661.52,
+          "dataEncerramentoProposta": "2027-01-26T10:00:00",
+          "linkPortalPNCP": "https://pncp.gov.br/app/editais/13127340000120/2025/36"
+        },
+        {
+          "numeroControlePNCP": "05959770000180-1-000001/2026",
+          "orgaoNome": "CAMARA MUNICIPAL DE BOA VISTA",
+          "uf": "RR",
+          "municipio": "Boa Vista",
+          "modalidade": "Pregão - Eletrônico",
+          "objeto": "Eventual e futura contratação de empresa especializada na elaboração de projeto executivo, fornecimento, instalação, comissionamento, manutenção preventiva e monitoramento remoto de sistema de geração de energia solar fotovoltaica on-grid (conectado à rede), com potência estimada de até 220 kWp, para atender às necessidades da Câmara Municipal de Boa Vista – RR.",
+          "valorTotalEstimadoBRL": 1359750,
+          "dataEncerramentoProposta": "2026-12-29T10:00:00",
+          "linkPortalPNCP": "https://pncp.gov.br/app/editais/05959770000180/2026/1"
+        },
+        {
+          "numeroControlePNCP": "14210389000104-1-000034/2026",
+          "orgaoNome": "MUNICIPIO DE IBIRAPUA",
+          "uf": "BA",
+          "municipio": "Ibirapuã",
+          "modalidade": "Pregão - Eletrônico",
+          "objeto": "Aquisição de uniformes personalizados a serem utilizados pelos servidores públicos municipais, alunos da rede municipal de ensino e pelos alunos que estão inclusos nas oficinas do CRAS.",
+          "valorTotalEstimadoBRL": 567294,
+          "dataEncerramentoProposta": "2026-12-31T00:00:00",
+          "linkPortalPNCP": "https://pncp.gov.br/app/editais/14210389000104/2026/34"
+        }
+      ]
+    },
+    {
+      "id": "saude",
+      "label": "Saúde, Hospitalar e Medicamentos",
+      "keywords": [
+        "hospitalar",
+        "medicamento",
+        "saude",
+        "laboratorio",
+        "odontologico",
+        "exame"
+      ],
+      "totalTenders": 8,
+      "totalEstimatedValueBRL": 136030023.37,
+      "samples": [
+        {
+          "numeroControlePNCP": "05816630000152-1-003932/2026",
+          "orgaoNome": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
+          "uf": "BA",
+          "municipio": "Salvador",
+          "modalidade": "Pregão - Eletrônico",
+          "objeto": "Serviços comuns e serviços comuns de engenharia",
+          "valorTotalEstimadoBRL": 109029584.28,
+          "dataEncerramentoProposta": "2027-01-13T10:00:00",
+          "linkPortalPNCP": "https://pncp.gov.br/app/editais/05816630000152/2026/3932"
+        },
+        {
+          "numeroControlePNCP": "46634291000170-1-001157/2025",
+          "orgaoNome": "MUNICIPIO DE ITAPETININGA",
+          "uf": "SP",
+          "municipio": "Itapetininga",
+          "modalidade": "Pregão - Eletrônico",
+          "objeto": "EDITAL DE ABERTURA DE ATA DE REGISTRO DE PREÇO PARA AQUISIÇÃO DE INSUMOS DE MEDICAMENTOS CONSTANTE OU NÃO DA LISTA RENAME – SECRETARIA MUNICIPAL DE SAÚDE - COM APLI-CAÇÃO DAS COTAS ABERTAS E RESERVADAS, NOS TERMOS DO ARTIGO 48, INCISO III DA LEI COMPLE-MENTAR Nº 123/2006",
+          "valorTotalEstimadoBRL": 14908526.11,
+          "dataEncerramentoProposta": "2026-12-25T14:00:00",
+          "linkPortalPNCP": "https://pncp.gov.br/app/editais/46634291000170/2025/1157"
+        },
+        {
+          "numeroControlePNCP": "10572022000180-1-001450/2025",
+          "orgaoNome": "SECRETARIA DE ADMINISTRACAO",
+          "uf": "PE",
+          "municipio": "Recife",
+          "modalidade": "Pregão - Eletrônico",
+          "objeto": "A presente licitação tem como objeto a formação de Ata de Registro de Preços Unificada da Saúde para o fornecimento eventual dos Dispositivos Médicos do tipo Curativos (Grupo 1), visando atender as necessidades dos hospitais e estabelecimentos vinculados a Secretaria Estadual de Saúde.",
+          "valorTotalEstimadoBRL": 5479290.63,
+          "dataEncerramentoProposta": "2027-01-05T09:00:00",
+          "linkPortalPNCP": "https://pncp.gov.br/app/editais/10572022000180/2025/1450"
+        },
+        {
+          "numeroControlePNCP": "00394544000185-1-001354/2026",
+          "orgaoNome": "MINISTERIO DA SAUDE",
+          "uf": "RJ",
+          "municipio": "Rio de Janeiro",
+          "modalidade": "Pregão - Eletrônico",
+          "objeto": "CONTRATAÇÃO DE DE PRESTAÇÃO DE SERVIÇOS DE CONTROLE MICROBIOLÓGICO PARA O MONITORAMENTO DE PONTOS CRÍTICOS, VALIDAÇÃO E REVALIDAÇÃO DE PROCESSOS DE PRODUÇÃO DE MEDICAMENTOS, NUTRIÇÃO ENTERAL E PARENTERAL, CENTRAL DE ESTERILIZAÇÃO DE MATERIAIS E UNIDADE DE TERAPIA INTENSIVA NAS UNIDADES ASSISTENCIAIS DO INSTITUTO NACIONAL DE CÂNCER - INCA.",
+          "valorTotalEstimadoBRL": 3081720,
+          "dataEncerramentoProposta": "2027-01-04T09:00:00",
+          "linkPortalPNCP": "https://pncp.gov.br/app/editais/00394544000185/2026/1354"
+        },
+        {
+          "numeroControlePNCP": "04786328000136-1-000084/2026",
+          "orgaoNome": "FUNDO MUNICIPAL DE SAUDE",
+          "uf": "GO",
+          "municipio": "Valparaíso de Goiás",
+          "modalidade": "Pregão - Eletrônico",
+          "objeto": "ADESÃO Nº 023/2026 ADESÃO DE ATA EM FAVOR DA SECRETARIA MUNICIPAL DE SAÚDE DE VALPARAÍSO DE GOIÁS DA EMPRESA CESAR SISTEMAS CONSTRUTIVOS LTDA, INSCRITA NO CNPJ Nº: 08.404.654/0001-92, PARA EVENTUAL AQUISIÇÃO E INSTALAÇÃO DE SALAS MODULARES E AMBIENTES COMPLEMENTARES, NOS TERMOS DO PREGÃO ELETRONICO/SRP Nº 053/2025 - PROCESSO ADMINISTRATIVO Nº 15559/2025 DA PREFEITURA MUNICIPAL DE GOIANIRA/GO ? FUNDO MUNICIPAL DE EDUCAÇÃO",
+          "valorTotalEstimadoBRL": 1495830,
+          "dataEncerramentoProposta": "2027-01-21T23:59:00",
+          "linkPortalPNCP": "https://pncp.gov.br/app/editais/04786328000136/2026/84"
+        },
+        {
+          "numeroControlePNCP": "29138344000143-1-000191/2026",
+          "orgaoNome": "MUNICIPIO DE PETROPOLIS",
+          "uf": "RJ",
+          "municipio": "Petrópolis",
+          "modalidade": "Pregão - Eletrônico",
+          "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL E FUTURA AQUISIÇÃO DE DIETAS ENTERAIS E SUPLEMENTOS ORAIS, PARA ATENDIMENTO A PACIENTES DAS UNIDADES DE SAÚDE VINCULADAS AO MUNICÍPIO DE PETRÓPOLIS, PELO PERÍODO DE 12 (DOZE) MESES - SECRETARIA MUNICIPAL DE SAÚDE.",
+          "valorTotalEstimadoBRL": 1493286.08,
+          "dataEncerramentoProposta": "2027-01-12T09:00:00",
+          "linkPortalPNCP": "https://pncp.gov.br/app/editais/29138344000143/2026/191"
+        }
+      ]
+    },
+    {
+      "id": "engenharia",
+      "label": "Engenharia, Obras e Manutenção Predial",
+      "keywords": [
+        "engenharia",
+        "manutencao",
+        "obra",
+        "eletrica",
+        "ar condicionado",
+        "reforma"
+      ],
+      "totalTenders": 8,
+      "totalEstimatedValueBRL": 317107421.26,
+      "samples": [
+        {
+          "numeroControlePNCP": "04892707000291-1-000011/2026",
+          "orgaoNome": "DNIT-DEPARTAMENTO NACIONAL DE INFRAEST DE TRANSPORTES",
+          "uf": "AM",
+          "municipio": "Manaus",
+          "modalidade": "Pregão - Eletrônico",
+          "objeto": "Contratação de empresa especializada para Execução dos Serviços Necessários à Manutenção Rodoviária (Conservação/Recuperação) na Rodovia BR-319/AM, com vistas a execução de Plano de Trabalho e Orçamento - P.A.T.O., por parâmetro de desempenho, trecho: Entroncamento BR-174/AM (A) (PRF (Manaus/AM)) - Divisa AM/RO, subtrecho: Entroncamento BR-174/AM (B)/AM-364 – Igarapé Caetano, segmento: km 346,20 - km 433,10, extensão: 86,90 km, Código SNV: 319BAM0130 -319BAM0140, sob ju",
+          "valorTotalEstimadoBRL": 205917419.6,
+          "dataEncerramentoProposta": "2027-01-07T11:00:00",
+          "linkPortalPNCP": "https://pncp.gov.br/app/editais/04892707000291/2026/11"
+        },
+        {
+          "numeroControlePNCP": "05816630000152-1-003932/2026",
+          "orgaoNome": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
+          "uf": "BA",
+          "municipio": "Salvador",
+          "modalidade": "Pregão - Eletrônico",
+          "objeto": "Serviços comuns e serviços comuns de engenharia",
+          "valorTotalEstimadoBRL": 109029584.28,
+          "dataEncerramentoProposta": "2027-01-13T10:00:00",
+          "linkPortalPNCP": "https://pncp.gov.br/app/editais/05816630000152/2026/3932"
+        },
+        {
+          "numeroControlePNCP": "05959770000180-1-000001/2026",
+          "orgaoNome": "CAMARA MUNICIPAL DE BOA VISTA",
+          "uf": "RR",
+          "municipio": "Boa Vista",
+          "modalidade": "Pregão - Eletrônico",
+          "objeto": "Eventual e futura contratação de empresa especializada na elaboração de projeto executivo, fornecimento, instalação, comissionamento, manutenção preventiva e monitoramento remoto de sistema de geração de energia solar fotovoltaica on-grid (conectado à rede), com potência estimada de até 220 kWp, para atender às necessidades da Câmara Municipal de Boa Vista – RR.",
+          "valorTotalEstimadoBRL": 1359750,
+          "dataEncerramentoProposta": "2026-12-29T10:00:00",
+          "linkPortalPNCP": "https://pncp.gov.br/app/editais/05959770000180/2026/1"
+        },
+        {
+          "numeroControlePNCP": "08184442000147-1-000016/2026",
+          "orgaoNome": "MUNICIPIO DE GUAMARE",
+          "uf": "RN",
+          "municipio": "Guamaré",
+          "modalidade": "Pregão - Eletrônico",
+          "objeto": "Contratação de empresa especializada na prestação de serviços continuados de acesso à internet por meio de link dedicado (3 Gbps - full duplex), incluindo implantação, manutenção e suporte técnico de infraestrutura em fibra óptica e serviços de intranet, bem como a disponibilização de Wi-Fi gratuito em praças e áreas públicas.",
+          "valorTotalEstimadoBRL": 475346.88,
+          "dataEncerramentoProposta": "2027-01-08T08:30:00",
+          "linkPortalPNCP": "https://pncp.gov.br/app/editais/08184442000147/2026/16"
+        },
+        {
+          "numeroControlePNCP": "18803072000132-1-000002/2026",
+          "orgaoNome": "MUNICIPIO DE BOCAIUVA",
+          "uf": "MG",
+          "municipio": "Bocaiúva",
+          "modalidade": "Pregão - Eletrônico",
+          "objeto": "[Portal de Compras Públicas] - REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE LUBRIFICANTES E CORRELATOS, PARA MANUTENÇÃO DE VEÍCULOS, MÁQUINAS E EQUIPAMENTOS DO MUNICÍPIO DE BOCAIÚVA/MG",
+          "valorTotalEstimadoBRL": 325320.5,
+          "dataEncerramentoProposta": "2027-01-05T09:29:00",
+          "linkPortalPNCP": "https://pncp.gov.br/app/editais/18803072000132/2026/2"
+        },
+        {
+          "numeroControlePNCP": "87613535000116-1-000435/2025",
+          "orgaoNome": "MUNICIPIO DE CARAZINHO",
+          "uf": "RS",
+          "municipio": "Carazinho",
+          "modalidade": "Pregão - Eletrônico",
+          "objeto": "MATERIAL PARA MANUTENÇÃO DA ILUMINAÇÃO PÚBLICA",
+          "valorTotalEstimadoBRL": 0,
+          "dataEncerramentoProposta": "2027-01-13T08:30:00",
+          "linkPortalPNCP": "https://pncp.gov.br/app/editais/87613535000116/2025/435"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "brandName": "Radar PNCP Direto",
+  "tagline": "Editais abertos do PNCP no seu WhatsApp todo dia às 07h30 — sem plataforma cara e sem perder prazo.",
+  "whatsappNumber": "5511999999999",
+  "contactEmail": "contato@radarpncpdireto.com.br",
+  "landingPageUrl": "https://labcortez.github.io/pncp-brazil-tenders-actor/",
+  "apifyStoreUrl": "https://apify.com/lcortez/brazil-pncp-tenders-extractor",
+  "weeklyPriceBRL": 79,
+  "monthlyPriceBRL": 247,
+  "proWeeklyPriceBRL": 147,
+  "proMonthlyPriceBRL": 497,
+  "whitelabelMonthlyPriceBRL": 997,
+  "paymentLinks": {
+    "weekly": "",
+    "monthly": "",
+    "pro": "",
+    "whitelabel": ""
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "demo-ti-sp",
+    "name": "Demo TI & Software (SP/MG)",
+    "plan": "trial",
+    "status": "trial",
+    "mode": "propostas_abertas",
+    "keywords": ["software", "informatica", "computador", "notebook", "servidor", "nuvem"],
+    "uf": ["SP", "MG"],
+    "modalidades": ["6", "8", "4"],
+    "minEstimatedValue": 20000,
+    "maxItemsPerRun": 8,
+    "whatsapp": "5511999999999",
+    "telegramChatId": null,
+    "email": null
+  },
+  {
+    "id": "demo-saude-sul",
+    "name": "Demo Hospitalar & Saúde (PR/RS/SC)",
+    "plan": "weekly",
+    "status": "active",
+    "mode": "propostas_abertas",
+    "keywords": ["hospitalar", "medicamento", "saude", "laboratorio", "odontologico"],
+    "uf": ["PR", "RS", "SC"],
+    "modalidades": ["6", "8", "4"],
+    "minEstimatedValue": 30000,
+    "maxItemsPerRun": 8,
+    "whatsapp": "5541999999999",
+    "telegramChatId": null,
+    "email": null
+  }
+]
